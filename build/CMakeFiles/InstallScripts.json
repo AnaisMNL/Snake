@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Documents/Cours/IMAC/Prog-algo/projet snake/Snake/build/cmake_install.cmake",
+		"C:/Documents/Cours/IMAC/Prog-algo/projet snake/Snake/build/_deps/terminal_ctrl-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

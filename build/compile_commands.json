@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Documents/Cours/IMAC/Prog-algo/projet snake/Snake/build",
+  "command": "C:\\Winlibs\\bin\\g++.exe -I\"C:/Documents/Cours/IMAC/Prog-algo/projet snake/Snake/build/_deps/terminal_ctrl-src/include/terminal_ctrl\" -g -o CMakeFiles\\snake.dir\\src\\main.cpp.obj -c \"C:\\Documents\\Cours\\IMAC\\Prog-algo\\projet snake\\Snake\\src\\main.cpp\"",
+  "file": "C:/Documents/Cours/IMAC/Prog-algo/projet snake/Snake/src/main.cpp",
+  "output": "C:/Documents/Cours/IMAC/Prog-algo/projet snake/Snake/build/CMakeFiles/snake.dir/src/main.cpp.obj"
+}
+]

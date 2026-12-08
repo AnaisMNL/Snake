@@ -1,0 +1,5 @@
+C:/Documents/Cours/IMAC/Prog-algo/projet snake/Snake/build/CMakeFiles/snake.dir
+C:/Documents/Cours/IMAC/Prog-algo/projet snake/Snake/build/CMakeFiles/edit_cache.dir
+C:/Documents/Cours/IMAC/Prog-algo/projet snake/Snake/build/CMakeFiles/rebuild_cache.dir
+C:/Documents/Cours/IMAC/Prog-algo/projet snake/Snake/build/_deps/terminal_ctrl-build/CMakeFiles/edit_cache.dir
+C:/Documents/Cours/IMAC/Prog-algo/projet snake/Snake/build/_deps/terminal_ctrl-build/CMakeFiles/rebuild_cache.dir
